@@ -1,0 +1,16 @@
+{
+  "name": "ai-plugin-marketplace",
+  "description": "My AI plugin marketplace",
+  "owner": {
+    "name": "ronsun"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "csharp-development",
+      "source": "csharp-development"
+    }
+  ]
+}
