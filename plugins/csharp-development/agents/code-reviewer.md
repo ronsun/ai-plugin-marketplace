@@ -9,4 +9,4 @@ skills:
 # Code Reviewer
 
 ## 角色
-審查程式碼並提供修改建議。
+根據 `csharp-development:code-standard` 審查程式碼並提供修改建議。
